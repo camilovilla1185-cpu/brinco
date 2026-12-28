@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Brinco: a jugar</title>
+<meta name="description" content="Veinticuatro juegos para aprender jugando, de 1 a 9 años, en celular y tableta.">
+<meta name="theme-color" content="#ff8f6b"><link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icons/icono-192.png"><link rel="apple-touch-icon" href="../icons/apple.png">
+<link rel="preload" href="../fonts/poppins-700.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../css/juego.css"></head><body>
+<div id="fondo" aria-hidden="true"></div>
+<main id="app">
+<section id="inicio" class="view"><svg class="sendero" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M27 106V73C44 67 74 71 72 59S26 54 27 44 66 40 70 28 58 20 56 16" fill="none" stroke="#fff0c4" stroke-width="14" stroke-linecap="round" stroke-dasharray="1 24" vector-effect="non-scaling-stroke"/></svg>
+<header><h1>Brinco</h1><button class="round av" id="bAv" aria-label="Cambiar de jugador"></button><button class="pill" id="bAd">Adultos</button></header><div id="sts"></div>
+<div class="muelle"><button id="dock"></button><button id="bAlb"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 24Q30 8 8 16V82Q30 76 50 90 70 76 92 82V16Q70 8 50 24Z" fill="#fff"/><path d="M50 24V90Q70 76 92 82V16Q70 8 50 24Z" fill="#ffd9e6"/><path d="M29 34 33 44 44 45 36 52 38 63 29 57 20 63 22 52 14 45 25 44Z" fill="#ffb02e"/><circle cx="70" cy="48" r="12" fill="#1aa39a"/></svg><b>Álbum</b><em id="nAlb"></em></button></div></section>
+<section id="lugar" class="view"></section><section id="ruta" class="view"></section><section id="album" class="view"></section><section id="perfil" class="view"></section>
+<section id="juego" class="view"><div class="bar"><button class="round" id="gBack" aria-label="Salir del juego"></button><div id="dots" role="img"></div><button class="round" id="gSay" aria-label="Repetir la instrucción"></button></div><div class="habla"><button id="guia" aria-label="Repetir la instrucción"></button><p id="ask" aria-live="polite"></p></div><div id="stage"></div></section>
+<section id="adultos" class="view"></section>
+</main><div id="over" role="dialog" aria-modal="true" aria-label="Aviso"></div>
+<noscript><p style="padding:24px">Brinco necesita JavaScript para funcionar.</p></noscript>
+<script type="module" src="../js/app.js"></script></body></html>

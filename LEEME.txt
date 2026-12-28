@@ -1,0 +1,20 @@
+BRINCO 2.0: juegos para aprender
+
+PUBLICAR EN NETLIFY
+1. Entra a https://app.netlify.com/drop
+2. Sube el ZIP completo o arrastra la carpeta descomprimida.
+3. Para actualizar un sitio existente: Deploys, y suelta ahí la carpeta nueva.
+No hay que compilar nada. Debe quedar en la raíz del dominio, no en una subcarpeta.
+
+PARA CAMBIAR ALGO
+js/app.js          navegación, ruta diaria, partidas, zona de adultos
+js/juegos-base.js  14 juegos
+js/juegos-mas.js   10 juegos
+js/arte.js         personajes, escenarios y láminas (SVG)
+js/sonido.js       música, efectos y voz
+js/estado.js       perfiles y datos guardados en el equipo
+Si publicas cambios, sube el número de versión en sw.js.
+
+TIPOGRAFÍA
+Poppins, licencia SIL Open Font License 1.1 (https://openfontlicense.org).
+Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins).
