@@ -1,6 +1,6 @@
 // Estado del dispositivo. Nada sale de aquí: solo localStorage.
 import {AN} from './arte.js';
-const KEY='brinco2',SET={calma:0,contraste:0,grande:0,ayuda:0,voz:1,sonido:1,musica:1};
+const KEY='brinco2',SET={calma:0,contraste:0,grande:0,ayuda:0,voz:1,sonido:1,musica:1,solo:1};
 export const BANDAS=['1 año','2 años','3 a 4 años','5 a 6 años','7 a 9 años'];
 export const AREAS={num:'Números',leer:'Lectura',mem:'Memoria y atención',log:'Lógica y espacio',emo:'Emociones y lenguaje',mano:'Manos y creatividad'};
 export const COLAR={num:'#e8296c',leer:'#f08a00',mem:'#2f6fed',log:'#7a45c9',emo:'#d9480f',mano:'#148a72'};

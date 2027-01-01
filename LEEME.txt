@@ -1,4 +1,4 @@
-BRINCO 2.0: juegos para aprender
+BRINCO 3.0: juegos para aprender
 
 PUBLICAR EN NETLIFY
 1. Entra a https://app.netlify.com/drop
@@ -8,6 +8,9 @@ No hay que compilar nada. Debe quedar en la raíz del dominio, no en una subcarp
 
 PARA CAMBIAR ALGO
 js/app.js          navegación, ruta diaria, partidas, zona de adultos
+js/peques.js       Brinco Peques: juguetes, candado y despedida
+js/colorear.js     estudio de pintura y dibujos guardados
+js/figuras.js      figuras para colorear
 js/juegos-base.js  14 juegos
 js/juegos-mas.js   10 juegos
 js/arte.js         personajes, escenarios y láminas (SVG)
